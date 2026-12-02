@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --bg-charcoal: #151918;
+  --bg-ivory: #f5f3ee;
+  --accent-bronze: #b38a57;
+  --accent-concrete: #a6a49f;
+  --text-dark: #202421;
+  --text-light: #f5f3ee;
+  --border-dark: rgba(245, 243, 238, 0.14);
+  --border-light: rgba(32, 36, 33, 0.14);
+}
+
+@theme inline {
+  --color-charcoal: #151918;
+  --color-charcoal-elevated: #1c2120;
+  --color-ivory: #f5f3ee;
+  --color-ivory-muted: #ebe7df;
+  --color-bronze: #b38a57;
+  --color-bronze-light: #c8a272;
+  --color-concrete: #a6a49f;
+  --color-ink: #202421;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #151918;
+  color: #f5f3ee;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #151918;
+  color: #f5f3ee;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #b38a57;
+  color: #151918;
+}
+
+.architectural-container {
+  width: 100%;
+  max-width: 1380px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 3.5rem);
+  padding-right: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.heading-hero {
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2.5rem, 6.2vw, 5.5rem);
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+.heading-section {
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2rem, 4.2vw, 3.65rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+.heading-subsection {
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(1.4rem, 2.3vw, 2.1rem);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
