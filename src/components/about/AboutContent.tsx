@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, Compass, DraftingCompass, Layers, ShieldCheck } from "lucide-react";
 import Link from "next/link";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Button } from "@/components/ui/Button";
 import { ImageReveal } from "@/components/ui/ImageReveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -99,9 +100,7 @@ export function AboutContent() {
                   <span className="text-[11px] font-medium uppercase tracking-[0.24em] text-bronze">
                     Principal Profile
                   </span>
-                  <span className="text-xs font-mono uppercase tracking-[0.18em] text-ink/60">
-                    {COMPANY.name}
-                  </span>
+                  <BrandLogo size="sm" showText={false} theme="light" />
                 </div>
 
                 <dl className="grid grid-cols-1 sm:grid-cols-2 gap-5">

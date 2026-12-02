@@ -50,6 +50,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: COMPANY.name,
+    images: [
+      {
+        url: "/images/grg-logo.jpg",
+        width: 1024,
+        height: 775,
+        alt: `${COMPANY.name} — ${COMPANY.tagline}`,
+      },
+    ],
   },
 };
 

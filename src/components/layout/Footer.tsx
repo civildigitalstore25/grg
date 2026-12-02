@@ -2,6 +2,7 @@
 
 import { ArrowUp, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { COMPANY, NAVIGATION_LINKS } from "@/data/company";
 import { SERVICES } from "@/data/services";
 
@@ -19,13 +20,11 @@ export function Footer() {
             <div>
               <Link
                 href="/"
-                className="inline-block font-display text-3xl font-semibold tracking-[0.22em] text-ivory hover:text-bronze transition-colors"
+                className="group inline-flex items-center"
+                aria-label="GRG Home"
               >
-                {COMPANY.name}
+                <BrandLogo size="md" theme="dark" />
               </Link>
-              <p className="mt-1.5 text-[10px] font-medium uppercase tracking-[0.28em] text-bronze">
-                {COMPANY.subtitle}
-              </p>
             </div>
 
             <div className="pt-2 space-y-1.5">

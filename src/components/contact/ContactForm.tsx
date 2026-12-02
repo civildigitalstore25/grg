@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Button } from "@/components/ui/Button";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
@@ -91,6 +92,9 @@ export function ContactFormSection() {
             className="lg:col-span-5 space-y-8"
           >
             <div>
+              <div className="mb-5">
+                <BrandLogo size="md" theme="light" />
+              </div>
               <div className="inline-flex items-center gap-3 mb-4">
                 <span className="h-px w-8 bg-bronze" aria-hidden="true" />
                 <span className="text-[11px] font-medium uppercase tracking-[0.24em] text-bronze">

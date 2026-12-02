@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Button } from "@/components/ui/Button";
 import { ImageReveal } from "@/components/ui/ImageReveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -62,14 +63,17 @@ export function AboutPreview() {
               </p>
 
               {/* Subtle Bronze Rule + Principal Attribution */}
-              <div className="pt-4 pb-2 border-t border-ink/12 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <p className="font-display text-sm font-semibold tracking-wide text-ink">
-                    {COMPANY.principal.fullTitle}
-                  </p>
-                  <p className="text-xs uppercase tracking-[0.18em] text-ink/65 mt-0.5">
-                    {COMPANY.principal.designation}
-                  </p>
+              <div className="pt-5 pb-2 border-t border-ink/12 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="flex items-center gap-4">
+                  <BrandLogo size="sm" showText={false} theme="light" />
+                  <div>
+                    <p className="font-display text-sm font-semibold tracking-wide text-ink">
+                      {COMPANY.principal.fullTitle}
+                    </p>
+                    <p className="text-xs uppercase tracking-[0.18em] text-ink/65 mt-0.5">
+                      {COMPANY.principal.designation}
+                    </p>
+                  </div>
                 </div>
                 <span className="font-serif italic text-base text-bronze">
                   {COMPANY.tagline}

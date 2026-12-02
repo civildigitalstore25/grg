@@ -5,7 +5,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { MobileMenu } from "@/components/layout/MobileMenu";
-import { COMPANY, NAVIGATION_LINKS } from "@/data/company";
+import { BrandLogo } from "@/components/ui/BrandLogo";
+import { NAVIGATION_LINKS } from "@/data/company";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -33,24 +34,13 @@ export function Navbar() {
         )}
       >
         <div className="architectural-container flex items-center justify-between gap-6">
-          {/* Typographic Wordmark */}
+          {/* Official Brand Logo */}
           <Link
             href="/"
-            className="group inline-flex flex-col focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-bronze"
+            className="group inline-flex items-center focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-bronze"
             aria-label="GRG — Engineering & Design Home"
           >
-            <div className="flex items-center gap-2.5">
-              <span className="font-display text-2xl sm:text-[26px] font-semibold tracking-[0.22em] text-ivory leading-none transition-colors group-hover:text-bronze">
-                {COMPANY.name}
-              </span>
-              <span
-                className="h-4 w-px bg-bronze/70 hidden sm:inline-block"
-                aria-hidden="true"
-              />
-            </div>
-            <span className="mt-1 text-[9px] sm:text-[10px] font-medium uppercase tracking-[0.26em] text-concrete group-hover:text-ivory/85 transition-colors">
-              {COMPANY.subtitle}
-            </span>
+            <BrandLogo size="sm" theme="dark" priority />
           </Link>
 
           {/* Desktop Navigation */}

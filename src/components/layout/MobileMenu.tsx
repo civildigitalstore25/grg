@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Mail, MapPin, Phone, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect } from "react";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { COMPANY, NAVIGATION_LINKS } from "@/data/company";
 import { cn } from "@/lib/utils";
 
@@ -51,15 +52,10 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
             <Link
               href="/"
               onClick={onClose}
-              className="flex flex-col"
+              className="group inline-flex items-center"
               aria-label="GRG Home"
             >
-              <span className="font-display text-2xl font-semibold tracking-[0.18em] text-ivory leading-none">
-                {COMPANY.name}
-              </span>
-              <span className="mt-1.5 text-[9px] tracking-[0.28em] text-bronze uppercase">
-                {COMPANY.subtitle}
-              </span>
+              <BrandLogo size="sm" theme="dark" />
             </Link>
 
             <button
