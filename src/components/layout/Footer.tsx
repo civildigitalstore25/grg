@@ -161,8 +161,8 @@ export function Footer() {
         <div className="architectural-container py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-concrete">
           <div className="flex flex-col items-center sm:items-start gap-1">
             <p>
-              © {new Date().getFullYear()} {COMPANY.name} —{" "}
-              {COMPANY.principal.fullTitle}. All rights reserved.
+              © 2026 {COMPANY.name} — {COMPANY.principal.fullTitle}. All rights
+              reserved.
             </p>
             <p>
               Design and development by{" "}
