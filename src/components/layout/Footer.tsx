@@ -159,10 +159,23 @@ export function Footer() {
       {/* Bottom Legal & Back to Top Bar */}
       <div className="border-t border-ivory/10">
         <div className="architectural-container py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-concrete">
-          <p>
-            © 2026 {COMPANY.name} — {COMPANY.principal.fullTitle}. All rights
-            reserved.
-          </p>
+          <div className="flex flex-col items-center sm:items-start gap-1">
+            <p>
+              © {new Date().getFullYear()} {COMPANY.name} —{" "}
+              {COMPANY.principal.fullTitle}. All rights reserved.
+            </p>
+            <p>
+              Design and development by{" "}
+              <a
+                href="https://tomscope.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-ivory/85 hover:text-bronze transition-colors"
+              >
+                Tom Scope Digital Marketing
+              </a>
+            </p>
+          </div>
 
           <div className="flex items-center gap-6">
             <span className="hidden md:inline text-concrete/75 tracking-wider uppercase text-[11px]">
